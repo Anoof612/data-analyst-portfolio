@@ -84,7 +84,7 @@ const projectCards = Array.from(
 const paginationContainer =
     document.getElementById("projectsPagination");
 
-const projectsPerPage = 6;
+const projectsPerPage = 3;
 
 let currentPage = 1;
 

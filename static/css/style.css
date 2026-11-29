@@ -192,12 +192,13 @@ img {
 ========================================= */
 
 .hero {
-    min-height: 100vh;
+    min-height: auto;
 
     display: flex;
     align-items: center;
 
-    padding-top: 75px;
+    padding-top: 130px;
+    padding-bottom: 60px;
 
     background:
         radial-gradient(
@@ -379,6 +380,15 @@ img {
 /* =========================================
    ABOUT
 ========================================= */
+
+#about {
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+
+#about .section-heading {
+    margin-bottom: 30px;
+}
 
 .about-content {
     display: grid;
@@ -738,6 +748,18 @@ img {
 /* =========================================
    EDUCATION
 ========================================= */
+
+#education {
+    padding: 60px 0;
+}
+
+#education .section-heading {
+    margin-bottom: 30px;
+}
+
+#education .section-heading > p:last-child {
+    max-width: 900px;
+}
 
 .timeline {
     position: relative;
@@ -1392,4 +1414,30 @@ footer {
 .certificate-content .project-link {
     margin-top: auto;
     padding-top: 10px;
+}
+/* Compact Projects Section */
+
+#projects {
+    padding: 60px 0;
+    scroll-margin-top: 75px;
+}
+
+#projects .section-heading {
+    margin-bottom: 30px;
+}
+
+.project-card {
+    padding: 22px;
+}
+
+.project-image {
+    margin-bottom: 15px;
+}
+
+.project-number {
+    margin-bottom: 10px;
+}
+
+.projects-pagination {
+    margin-top: 25px;
 }
